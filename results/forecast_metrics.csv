@@ -1,0 +1,5 @@
+test_month,model,overall_rmse_kw,overall_mae_kw,peak_rmse_kw,peak_underprediction_pct,peak_mean_bias_kw
+APR,Baseline_MSE_LGBM,6.213,4.525,5.831,22.08,3.512
+APR,PeakAware_Quantile_LGBM_q0.75,6.278,4.692,6.035,14.69,4.133
+NOV,Baseline_MSE_LGBM,14.924,12.343,15.108,13.33,11.033
+NOV,PeakAware_Quantile_LGBM_q0.75,16.511,13.701,19.44,8.23,15.795
